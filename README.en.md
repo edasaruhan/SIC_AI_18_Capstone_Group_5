@@ -51,24 +51,47 @@ From left to right, choose a duration, review the session outcome, and see the K
 
 ## SözümSöz features
 
-| Feature | What it does |
-|---|---|
-| **Time promise and reminder** | Choose a duration, see your estimate, and reconsider your choice when an appropriate reminder appears. |
-| **Hook Score** | An app score for attention-retaining design features such as infinite scroll. |
-| **Kintsugi tree, badges and friends** | See progress in your tree and badges. The Friends screen illustrates peer support with sample profiles. |
-| **Break Bank** | Choose a short break with breathing, movement, or nature sounds. |
-| **Coach and statistics** | Use suggested questions, history-based guidance, tasks, and summaries. |
-| **Evidence panel** | Recalculate ROC-AUC, Brier, and ECE in your browser using 24 simulated sample records. |
-
 ### Working systems in the demo
 
-| System | How can you try it? |
+Choose a duration, complete a simulated session, and explore the systems that turn each time promise into feedback and a next step.
+
+#### Time decisions and sessions
+
+| System | Try it in the demo |
 |---|---|
-| **LightGBM and duration recommendation** | Pick an app and compare several durations. Your browser estimates the chance of keeping a promise using the selected duration and session history. |
-| **Timer, reminder, and log** | Start a promise, watch the timer, and end the session. Review the outcome under Status and History. The web demo simulates the target app session inside the prototype. |
-| **Progress and breaks** | Open Profile to see the tree and badges. Choose a breathing or movement break in Break Bank. The Friends screen uses sample profiles. |
-| **Coach** | Pick a suggested question. The default demo uses template responses. Live connectivity is optional. |
-| **Evidence panel** | Under Evidence, select **Load sample rows**. The browser calculates ROC-AUC, Brier, and ECE for 24 simulated rows. |
+| **Promise screen and duration options** | Choose an app, compare durations, and make your own promise. |
+| **LightGBM estimate and duration recommendation** | See your estimated chance of keeping each promise and the recommended duration. |
+| **Hook Score** | Review attention-retaining design features, such as infinite scroll, by app. |
+| **Timer and timely reminders** | Start a simulated session and track its duration. When a reminder appears, you choose whether to continue. |
+| **Session outcome and points** | End the session and compare your promised duration with your actual session time. |
+
+#### Progress, motivation, and breaks
+
+| System | Try it in the demo |
+|---|---|
+| **Status, History, and Charts** | Review your promise-keeping rate, streak, past sessions, and usage by app. |
+| **Kintsugi tree, levels, and badges** | See how keeping promises changes your profile tree and earns badges. |
+| **Challenges and rewards** | Review goals, progress, and the rewards tied to challenges. |
+| **Friends** | Explore weekly goals and peer support through sample profiles. |
+| **Break Bank** | Choose a short breathing, movement, or nature-sound break and start the player. |
+
+#### Personal guidance, Coach, and settings
+
+| System | Try it in the demo |
+|---|---|
+| **Recommendations and trend simulation** | Review recommendations in your profile and run an illustrative scenario based on your current trend. |
+| **Coach and suggested questions** | Pick a question about your digital habits. The default demo uses template responses. Live connectivity is optional. |
+| **Daily and weekly summaries** | Summarise session records by day or week. |
+| **Tutorial and guide** | Start the interactive tour or revisit a section in the guide. |
+| **Privacy and appearance** | Open the privacy notice, switch language or theme, and review local data options. |
+
+#### Evidence and model inspection
+
+| System | Try it in the demo |
+|---|---|
+| **CSV model evaluation** | Load 24 simulated sample rows or select your own CSV. ROC-AUC, Brier score, and ECE are calculated in the browser. |
+| **Calibration chart** | Compare predicted probabilities with observed promise-keeping rates across probability bins. |
+| **Model, data, and reminder policy** | Explore the model, raw data, verification, and reminder sections in the Evidence panel. |
 
 ## Architecture and model
 

@@ -51,24 +51,47 @@ Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Gö
 
 ## SözümSöz içerikleri
 
-| Özellik | Ne yapar? |
-|---|---|
-| **Süre sözü ve hatırlatma** | Süreyi seç, kişisel tahmini gör ve gerektiğinde gelen hatırlatmayla kararını yeniden değerlendir. |
-| **Kanca Skoru** | Sonsuz kaydırma gibi dikkati tutan tasarım özellikleri için bir uygulama skoru. |
-| **Kintsugi ağacı, rozetler ve arkadaşlar** | İlerlemeyi ağacında ve rozetlerinde gör. Arkadaşlar ekranı dayanışma fikrini örnek profillerle gösterir. |
-| **Mola Kasası** | Nefes, hareket veya doğa sesiyle kısa bir ara seç. |
-| **Koç ve istatistikler** | Hazır soruları, geçmişe dayalı önerileri, görevleri ve özetleri kullan. |
-| **Kanıt paneli** | 24 simüle örnek kayıttan ROC-AUC, Brier ve ECE’yi tarayıcıda yeniden hesapla. |
-
 ### Demoda çalışan sistemler
 
-| Sistem | Demoda nasıl deneyebilirsin? |
+Bir süre seç, simüle oturumu tamamla ve her süre sözünü geri bildirime ve bir sonraki adıma dönüştüren sistemleri keşfet.
+
+#### Süre kararı ve oturum
+
+| Sistem | Demoda ne yapabilirsin? |
 |---|---|
-| **LightGBM ve süre tavsiyesi** | Bir uygulama seçip farklı süreleri karşılaştır. Tarayıcı, seçtiğin süre ve oturum geçmişine göre söz tutma tahminini hesaplar. |
-| **Sayaç, hatırlatma ve kayıt** | Bir söz başlat, sayacı izle ve oturumu bitir. Sonucu Durumum ve Geçmiş ekranlarında incele. Web demosu hedef uygulama oturumunu kendi içinde simüle eder. |
-| **İlerleme ve mola** | Profil’de ağacı ve rozetleri göster. Mola Kasası’nda bir nefes veya hareket molası seç. Arkadaşlar ekranında örnek profiller bulunur. |
-| **Koç** | Hazır sorulardan birini seç. Varsayılan demo şablon yanıtları kullanır. Canlı bağlantı isteğe bağlıdır. |
-| **Kanıt paneli** | Kanıt bölümünde **Örnek satırları yükle** düğmesine bas. Tarayıcı 24 simüle satır için ROC-AUC, Brier ve ECE’yi hesaplar. |
+| **Söz ekranı ve süre seçenekleri** | Uygulamayı seç, farklı süreleri karşılaştır ve kendi sözünü ver. |
+| **LightGBM tahmini ve süre önerisi** | Her süre için kişisel söz tutma tahminini ve önerilen süreyi gör. |
+| **Kanca Skoru** | Sonsuz kaydırma gibi dikkat tutan tasarım özelliklerini uygulama bazında incele. |
+| **Sayaç ve zamanında hatırlatma** | Simüle oturumu başlat ve süreyi izle. Uygun durumda hatırlatma gelir ve devam kararı sende kalır. |
+| **Oturum sonucu ve puan** | Oturumu bitirip söz verdiğin süreyi ve gerçekleşen süreyi karşılaştır. |
+
+#### İlerleme, motivasyon ve mola
+
+| Sistem | Demoda ne yapabilirsin? |
+|---|---|
+| **Durumum, Geçmiş ve Grafikler** | Söz tutma oranını, serini, eski oturumlarını ve uygulamalara göre kullanımını gör. |
+| **Kintsugi ağacı, seviyeler ve rozetler** | Tuttuğun sözlerin profilindeki ağaca ve kazandığın rozetlere nasıl yansıdığını gör. |
+| **Görevler ve ödüller** | Hedefleri, ilerlemeyi ve görevlere bağlı ödülleri incele. |
+| **Arkadaşlar** | Örnek profiller üzerinden haftalık hedef ve karşılıklı destek deneyimine bak. |
+| **Mola Kasası** | Nefes, hareket veya doğa sesi için kısa bir mola seç ve oynatıcıyı başlat. |
+
+#### Kişisel öneriler, Koç ve ayarlar
+
+| Sistem | Demoda ne yapabilirsin? |
+|---|---|
+| **Tavsiyeler ve gidişat simülasyonu** | Profilinde önerileri gör ve mevcut gidişat için örnek bir senaryo çalıştır. |
+| **Koç ve hazır sorular** | Dijital alışkanlıkların hakkında hazır bir soru seç. Varsayılan demo şablon yanıtlar kullanır. Canlı bağlantı isteğe bağlıdır. |
+| **Günlük ve haftalık özet** | Oturum kayıtlarını günlük ya da haftalık olarak özetle. |
+| **Öğretici ve rehber** | İlk kullanımda etkileşimli turu aç veya rehberden istediğin bölüme dön. |
+| **Gizlilik ve görünüm** | Bilgilendirme ekranını aç, dil ve temayı değiştir, yerel kayıt seçeneklerini incele. |
+
+#### Kanıt ve model inceleme
+
+| Sistem | Demoda ne yapabilirsin? |
+|---|---|
+| **CSV ile model değerlendirme** | 24 simüle örnek kaydı aç veya kendi CSV’ni seç. ROC-AUC, Brier ve ECE tarayıcıda hesaplanır. |
+| **Kalibrasyon grafiği** | Tahmin aralıklarında modelin olasılığıyla gözlenen söz tutma oranını karşılaştır. |
+| **Model, veri ve hatırlatma politikası** | Kanıt panelindeki model, ham veri, doğrulama ve hatırlatma bölümlerini incele. |
 
 ## Mimari ve model
 
@@ -179,24 +202,47 @@ From left to right, choose a duration, review the session outcome, and see the K
 
 ## SözümSöz features
 
-| Feature | What it does |
-|---|---|
-| **Time promise and reminder** | Choose a duration, see your estimate, and reconsider your choice when an appropriate reminder appears. |
-| **Hook Score** | An app score for attention-retaining design features such as infinite scroll. |
-| **Kintsugi tree, badges and friends** | See progress in your tree and badges. The Friends screen illustrates peer support with sample profiles. |
-| **Break Bank** | Choose a short break with breathing, movement, or nature sounds. |
-| **Coach and statistics** | Use suggested questions, history-based guidance, tasks, and summaries. |
-| **Evidence panel** | Recalculate ROC-AUC, Brier, and ECE in your browser using 24 simulated sample records. |
-
 ### Working systems in the demo
 
-| System | How can you try it? |
+Choose a duration, complete a simulated session, and explore the systems that turn each time promise into feedback and a next step.
+
+#### Time decisions and sessions
+
+| System | Try it in the demo |
 |---|---|
-| **LightGBM and duration recommendation** | Pick an app and compare several durations. Your browser estimates the chance of keeping a promise using the selected duration and session history. |
-| **Timer, reminder, and log** | Start a promise, watch the timer, and end the session. Review the outcome under Status and History. The web demo simulates the target app session inside the prototype. |
-| **Progress and breaks** | Open Profile to see the tree and badges. Choose a breathing or movement break in Break Bank. The Friends screen uses sample profiles. |
-| **Coach** | Pick a suggested question. The default demo uses template responses. Live connectivity is optional. |
-| **Evidence panel** | Under Evidence, select **Load sample rows**. The browser calculates ROC-AUC, Brier, and ECE for 24 simulated rows. |
+| **Promise screen and duration options** | Choose an app, compare durations, and make your own promise. |
+| **LightGBM estimate and duration recommendation** | See your estimated chance of keeping each promise and the recommended duration. |
+| **Hook Score** | Review attention-retaining design features, such as infinite scroll, by app. |
+| **Timer and timely reminders** | Start a simulated session and track its duration. When a reminder appears, you choose whether to continue. |
+| **Session outcome and points** | End the session and compare your promised duration with your actual session time. |
+
+#### Progress, motivation, and breaks
+
+| System | Try it in the demo |
+|---|---|
+| **Status, History, and Charts** | Review your promise-keeping rate, streak, past sessions, and usage by app. |
+| **Kintsugi tree, levels, and badges** | See how keeping promises changes your profile tree and earns badges. |
+| **Challenges and rewards** | Review goals, progress, and the rewards tied to challenges. |
+| **Friends** | Explore weekly goals and peer support through sample profiles. |
+| **Break Bank** | Choose a short breathing, movement, or nature-sound break and start the player. |
+
+#### Personal guidance, Coach, and settings
+
+| System | Try it in the demo |
+|---|---|
+| **Recommendations and trend simulation** | Review recommendations in your profile and run an illustrative scenario based on your current trend. |
+| **Coach and suggested questions** | Pick a question about your digital habits. The default demo uses template responses. Live connectivity is optional. |
+| **Daily and weekly summaries** | Summarise session records by day or week. |
+| **Tutorial and guide** | Start the interactive tour or revisit a section in the guide. |
+| **Privacy and appearance** | Open the privacy notice, switch language or theme, and review local data options. |
+
+#### Evidence and model inspection
+
+| System | Try it in the demo |
+|---|---|
+| **CSV model evaluation** | Load 24 simulated sample rows or select your own CSV. ROC-AUC, Brier score, and ECE are calculated in the browser. |
+| **Calibration chart** | Compare predicted probabilities with observed promise-keeping rates across probability bins. |
+| **Model, data, and reminder policy** | Explore the model, raw data, verification, and reminder sections in the Evidence panel. |
 
 ## Architecture and model
 
