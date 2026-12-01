@@ -14,21 +14,7 @@ Samsung Innovation Campus AI · 18. dönem · Capstone Grup 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Canlı demo QR kodu"></a>
 
-### Pilot çalışmada ne gördük?
-
-**%78 (18/23)** katılımcının söz tutma oranı pilot oturumlarının ikinci yarısında arttı. **224 oturumda** toplam söz tutma oranı ilk yarıda **%44 (49/111)**, ikinci yarıda **%65 (74/113)** oldu. Son ankette **19/23** katılımcı, uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü belirtti. Pilotumuzda karşılaştırma grubu yoktu.
-
-[Ürün ve kullanım](#sözümsöz-nedir) · [Çalışan sistemler](#sözümsöz-içerikleri) · [Model ve doğrulama](#doğrulama-ve-pilot-sonuçları)
-
-## Anketler ve pilot çalışma
-
-| Çalışma | Özgün bağlantı | Depodaki kopya |
-|---|---|---|
-| Başlangıç anketi | [Aç](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [Görüntüle](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
-| Başlangıç anketi sonuçları | [Aç](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
-| Değerlendirme anketi | [Aç](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [Görüntüle](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
-| Değerlendirme anketi sonuçları | [Aç](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
-| Pilot oturum kayıtları | [Aç](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
+[Ürün ve kullanım](#sözümsöz-nedir) · [Çalışan sistemler](#sözümsöz-içerikleri) · [Model ve doğrulama](#doğrulama-ve-pilot-sonuçları) · [Anketler ve pilot çalışma](#anketler-ve-pilot-çalışma)
 
 ## SözümSöz nedir?
 
@@ -93,7 +79,19 @@ SözümSöz’ü **233 doğrulama testi dâhil 284 otomatik kontrolle** sınadı
 
 ![Model ve hatırlatma ölçümleri](Gorseller/Visuals/model-metrics.png)
 
-Pilotumuzda **23 katılımcıyla 224 oturum** kaydettik. Her katılımcının oturumlarını ikiye ayırdığımızda söz tutma oranı ilk yarıda **49/111 (%44)**, ikinci yarıda **74/113 (%65)** oldu. **18/23 katılımcıda** oran arttı. Son ankette **19/23 katılımcı** uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü söyledi. Pilot çalışmada karşılaştırma grubu yoktu.
+### Pilot çalışmada ne gördük?
+
+**%78 (18/23)** katılımcının söz tutma oranı pilot oturumlarının ikinci yarısında arttı. **224 oturumda** toplam söz tutma oranı ilk yarıda **%44 (49/111)**, ikinci yarıda **%65 (74/113)** oldu. Son ankette **19/23** katılımcı, uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü belirtti.
+
+## Anketler ve pilot çalışma
+
+| Çalışma | Özgün bağlantı | Depodaki kopya |
+|---|---|---|
+| Başlangıç anketi | [Aç](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [Görüntüle](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
+| Başlangıç anketi sonuçları | [Aç](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
+| Değerlendirme anketi | [Aç](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [Görüntüle](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
+| Değerlendirme anketi sonuçları | [Aç](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
+| Pilot oturum kayıtları | [Aç](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [Görüntüle](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
 
 ## Gizlilik ve demo kapsamı
 
@@ -130,21 +128,7 @@ Samsung Innovation Campus AI · Cohort 18 · Capstone Group 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Live demo QR code"></a>
 
-### What did we see in the pilot?
-
-**78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app. Our pilot had no comparison group.
-
-[Product and quick start](#what-is-sözümsöz) · [Working systems](#sözümsöz-features) · [Model and verification](#verification-and-pilot-results)
-
-## Surveys and pilot study
-
-| Study | Original link | Repository copy |
-|---|---|---|
-| Baseline questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [View](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
-| Baseline survey results | [Open](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [View](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
-| Follow-up questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [View](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
-| Follow-up survey results | [Open](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [View](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
-| Pilot session records | [Open](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [View](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
+[Product and quick start](#what-is-sözümsöz) · [Working systems](#sözümsöz-features) · [Model and verification](#verification-and-pilot-results) · [Surveys and pilot study](#surveys-and-pilot-study)
 
 ## What is SözümSöz?
 
@@ -209,7 +193,19 @@ In offline replay, our reminder policy alerted on 12.3% of sessions, caught 24.5
 
 ![Model and reminder metrics](Gorseller/Visuals/model-metrics.png)
 
-In our pilot, we recorded **224 sessions with 23 participants**. When we split each participant’s sessions into two halves, promise keeping was **49/111 (44%)** in the first half and **74/113 (65%)** in the second. It increased for **18/23 participants**. In the follow-up survey, **19/23 participants** said they thought more often about how long they would stay before opening an app. The pilot had no comparison group.
+### What did we see in the pilot?
+
+**78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app.
+
+## Surveys and pilot study
+
+| Study | Original link | Repository copy |
+|---|---|---|
+| Baseline questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [View](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
+| Baseline survey results | [Open](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [View](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
+| Follow-up questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [View](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
+| Follow-up survey results | [Open](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [View](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
+| Pilot session records | [Open](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [View](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
 
 ## Privacy and demo scope
 

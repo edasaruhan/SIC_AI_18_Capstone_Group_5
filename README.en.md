@@ -14,15 +14,7 @@ Samsung Innovation Campus AI · Cohort 18 · Capstone Group 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Live demo QR code"></a>
 
-## Surveys and pilot study
-
-| Study | Original link | Repository copy |
-|---|---|---|
-| Baseline questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [View](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
-| Baseline survey results | [Open](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [View](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
-| Follow-up questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [View](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
-| Follow-up survey results | [Open](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [View](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
-| Pilot session records | [Open](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [View](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
+[Product and quick start](#what-is-sözümsöz) · [Working systems](#sözümsöz-features) · [Model and verification](#verification-and-pilot-results) · [Surveys and pilot study](#surveys-and-pilot-study)
 
 ## What is SözümSöz?
 
@@ -39,6 +31,12 @@ Open the tutorial on your first visit. The web demo simulates app sessions withi
 
 ![Decision flow](Gorseller/Visuals/decision-flow.png)
 
+### Demo at a glance
+
+![Screenshots of the time promise, session outcome, and Kintsugi tree](Gorseller/Visuals/readme-demo-preview.png)
+
+From left to right, choose a duration, review the session outcome, and see the Kintsugi tree in your profile. These are product screenshots from our final presentation.
+
 ## SözümSöz features
 
 | Feature | What it does |
@@ -49,6 +47,16 @@ Open the tutorial on your first visit. The web demo simulates app sessions withi
 | **Break Bank** | Choose a short break with breathing, movement, or nature sounds. |
 | **Coach and statistics** | Use suggested questions, history-based guidance, tasks, and summaries. |
 | **Evidence panel** | Recalculate ROC-AUC, Brier, and ECE in your browser using 24 simulated sample records. |
+
+### Working systems in the demo
+
+| System | How can you try it? |
+|---|---|
+| **LightGBM and duration recommendation** | Pick an app and compare several durations. Your browser estimates the chance of keeping a promise using the selected duration and session history. |
+| **Timer, reminder, and log** | Start a promise, watch the timer, and end the session. Review the outcome under Status and History. The web demo simulates the target app session inside the prototype. |
+| **Progress and breaks** | Open Profile to see the tree and badges. Choose a breathing or movement break in Break Bank. The Friends screen uses sample profiles. |
+| **Coach** | Pick a suggested question. The default demo uses template responses. Live connectivity is optional. |
+| **Evidence panel** | Under Evidence, select **Load sample rows**. The browser calculates ROC-AUC, Brier, and ECE for 24 simulated rows. |
 
 ## Architecture and model
 
@@ -71,7 +79,19 @@ In offline replay, our reminder policy alerted on 12.3% of sessions, caught 24.5
 
 ![Model and reminder metrics](Gorseller/Visuals/model-metrics.png)
 
-In our pilot, we recorded **224 sessions with 23 participants**. When we split each participant’s sessions into two halves, promise keeping was **49/111 (44%)** in the first half and **74/113 (65%)** in the second. It increased for **18/23 participants**. In the follow-up survey, **19/23 participants** said they thought more often about how long they would stay before opening an app. The pilot had no comparison group.
+### What did we see in the pilot?
+
+**78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app.
+
+## Surveys and pilot study
+
+| Study | Original link | Repository copy |
+|---|---|---|
+| Baseline questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSel2z5YIk5fF_rKRq5LePadvMqPJzDcUDbEGP2_b9o4TYWd3g/viewform?usp=preview) | [View](Anketler/Surveys/Baslangic_Anketi%20-%20Baseline_Questionnaire.docx) |
+| Baseline survey results | [Open](https://docs.google.com/document/d/1c-pI-uJ6aUQu9s4eTaGXgfD01w2hi-6ztQlrqvw-Qe4/edit?usp=sharing) | [View](Anketler/Surveys/Baslangic_Anketi_Sonuclari%20-%20Baseline_Results.pdf) |
+| Follow-up questionnaire | [Open](https://docs.google.com/forms/d/e/1FAIpQLSe-q57Af6lTBEtNHSstWPucwQkhsNQHOCqNwf4JZMFszdAiyA/viewform?usp=preview) | [View](Anketler/Surveys/Degerlendirme_Anketi%20-%20Followup_Questionnaire.docx) |
+| Follow-up survey results | [Open](https://docs.google.com/document/d/1ZYAXJNFvL9lLWHWLl9GaFuUiCgEiXFP9CbJnTXZia10/edit?usp=sharing) | [View](Anketler/Surveys/Degerlendirme_Anketi_Sonuclari%20-%20Followup_Results.pdf) |
+| Pilot session records | [Open](https://docs.google.com/document/d/15G8Apsv2lWXuIXK7XvPPJScjErKR5XExHUhKRjpgAT8/edit?usp=sharing) | [View](Anketler/Surveys/Pilot_Oturum_Kayitlari%20-%20Pilot_Session_Records.pdf) |
 
 ## Privacy and demo scope
 
