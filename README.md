@@ -14,6 +14,18 @@ Samsung Innovation Campus AI · 18. dönem · Capstone Grup 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Canlı demo QR kodu"></a>
 
+### Demoya bir bakış
+
+![Süre sözü, oturum sonucu ve kintsugi ağacından ekran görüntüleri](readme-demo-preview.png)
+
+Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Görselleri final sunumumuzdaki ürün ekranlarından aldık.
+
+### Pilot çalışmada ne gördük?
+
+**%78 (18/23)** katılımcının söz tutma oranı pilot oturumlarının ikinci yarısında arttı. **224 oturumda** toplam söz tutma oranı ilk yarıda **%44 (49/111)**, ikinci yarıda **%65 (74/113)** oldu. Son ankette **19/23** katılımcı, uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü belirtti. Pilotumuzda karşılaştırma grubu yoktu.
+
+[Ürün ve kullanım](#sözümsöz-nedir) · [Çalışan sistemler](#sözümsöz-içerikleri) · [Model ve doğrulama](#doğrulama-ve-pilot-sonuçları)
+
 ## Anketler ve pilot çalışma
 
 | Çalışma | Özgün bağlantı | Depodaki kopya |
@@ -49,6 +61,16 @@ SözümSöz’ü, telefonunda planladığından uzun kalan kişilerin kendi sür
 | **Mola Kasası** | Nefes, hareket veya doğa sesiyle kısa bir ara seç. |
 | **Koç ve istatistikler** | Hazır soruları, geçmişe dayalı önerileri, görevleri ve özetleri kullan. |
 | **Kanıt paneli** | 24 simüle örnek kayıttan ROC-AUC, Brier ve ECE’yi tarayıcıda yeniden hesapla. |
+
+### Demoda çalışan sistemler
+
+| Sistem | Demoda nasıl deneyebilirsin? |
+|---|---|
+| **LightGBM ve süre tavsiyesi** | Bir uygulama seçip farklı süreleri karşılaştır. Tarayıcı, seçtiğin süre ve oturum geçmişine göre söz tutma tahminini hesaplar. |
+| **Sayaç, hatırlatma ve kayıt** | Bir söz başlat, sayacı izle ve oturumu bitir. Sonucu Durumum ve Geçmiş ekranlarında incele. Web demosu hedef uygulama oturumunu kendi içinde simüle eder. |
+| **İlerleme ve mola** | Profil’de ağacı ve rozetleri göster. Mola Kasası’nda bir nefes veya hareket molası seç. Arkadaşlar ekranında örnek profiller bulunur. |
+| **Koç** | Hazır sorulardan birini seç. Varsayılan demo şablon yanıtları kullanır. Canlı bağlantı isteğe bağlıdır. |
+| **Kanıt paneli** | Kanıt bölümünde **Örnek satırları yükle** düğmesine bas. Tarayıcı 24 simüle satır için ROC-AUC, Brier ve ECE’yi hesaplar. |
 
 ## Mimari ve model
 
@@ -108,6 +130,18 @@ Samsung Innovation Campus AI · Cohort 18 · Capstone Group 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Live demo QR code"></a>
 
+### Demo at a glance
+
+![Screenshots of the time promise, session outcome, and Kintsugi tree](readme-demo-preview.png)
+
+From left to right, choose a duration, review the session outcome, and see the Kintsugi tree in your profile. These are product screenshots from our final presentation.
+
+### What did we see in the pilot?
+
+**78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app. Our pilot had no comparison group.
+
+[Product and quick start](#what-is-sözümsöz) · [Working systems](#sözümsöz-features) · [Model and verification](#verification-and-pilot-results)
+
 ## Surveys and pilot study
 
 | Study | Original link | Repository copy |
@@ -143,6 +177,16 @@ Open the tutorial on your first visit. The web demo simulates app sessions withi
 | **Break Bank** | Choose a short break with breathing, movement, or nature sounds. |
 | **Coach and statistics** | Use suggested questions, history-based guidance, tasks, and summaries. |
 | **Evidence panel** | Recalculate ROC-AUC, Brier, and ECE in your browser using 24 simulated sample records. |
+
+### Working systems in the demo
+
+| System | How can you try it? |
+|---|---|
+| **LightGBM and duration recommendation** | Pick an app and compare several durations. Your browser estimates the chance of keeping a promise using the selected duration and session history. |
+| **Timer, reminder, and log** | Start a promise, watch the timer, and end the session. Review the outcome under Status and History. The web demo simulates the target app session inside the prototype. |
+| **Progress and breaks** | Open Profile to see the tree and badges. Choose a breathing or movement break in Break Bank. The Friends screen uses sample profiles. |
+| **Coach** | Pick a suggested question. The default demo uses template responses. Live connectivity is optional. |
+| **Evidence panel** | Under Evidence, select **Load sample rows**. The browser calculates ROC-AUC, Brier, and ECE for 24 simulated rows. |
 
 ## Architecture and model
 
