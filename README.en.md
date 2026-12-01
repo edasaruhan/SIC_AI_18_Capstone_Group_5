@@ -18,9 +18,21 @@ Samsung Innovation Campus AI · Cohort 18 · Capstone Group 5
 
 ## What is SözümSöz?
 
-We built SözümSöz to help people who spend longer than planned on their phones act on their own time decisions. When opening an app, you set a time promise. You see the probability of keeping it, receive a reminder when appropriate, and review the outcome afterward. The choice to continue stays with you.
+**“I’ll just check for two minutes.” How long do those two minutes usually last?** SözümSöz is an AI-powered digital wellbeing prototype that lets you choose a duration when opening an app and see how that decision played out when the session ends.
 
-## How do you use it?
+### The problem and our objective
+
+In Türkiye, internet users aged 16 and over spend an average of **4 hours and 4 minutes** a day accessing the internet on mobile phones. We focused on a familiar moment within that time. We open an app for a quick check and stay longer than planned. Our goal is to help people set their own limit and make a deliberate choice about continuing. [We Are Social and Meltwater, Digital 2025, GWI data](https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf#page=81)
+
+We ran a **baseline survey with 23 university students**. Of the 19 who planned a duration, **15** said they often or always went over it. **14 of 23** preferred a reminder before time ran out and wanted to decide for themselves whether to continue. These two findings shaped the time promise and the choice to continue.
+
+### Our solution
+
+**You choose the duration. SözümSöz helps you recognise when it might be worth pausing.** As you open an app, the model estimates the chance of keeping the promise for the duration you chose. A reminder appears when appropriate. At the end, you compare the actual session time with your promise and see your progress through your tree, badges, and summaries. In the same flow, the **Hook Score** describes the app’s attention-retaining design, while the **personal estimate** explains your time decision for that session.
+
+## How do you use it? Live demo
+
+[**Open the demo in your browser**](https://sozum-soz-demo.roanseahorse32.chatgpt.site/) and try this flow.
 
 1. Open the live demo or open the HTML file in your browser.
 2. Pick an app such as Instagram and choose how long you want to stay.
@@ -79,7 +91,9 @@ In offline replay, our reminder policy alerted on 12.3% of sessions, caught 24.5
 
 ![Model and reminder metrics](Gorseller/Visuals/model-metrics.png)
 
-### What did we see in the pilot?
+### Pilot and impact
+
+Our pilot looked at two questions. Did participants think about their intended duration more often, and what changed in the session records?
 
 **78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app.
 
