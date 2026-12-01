@@ -14,12 +14,6 @@ Samsung Innovation Campus AI · 18. dönem · Capstone Grup 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Canlı demo QR kodu"></a>
 
-### Demoya bir bakış
-
-![Süre sözü, oturum sonucu ve kintsugi ağacından ekran görüntüleri](readme-demo-preview.png)
-
-Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Görselleri final sunumumuzdaki ürün ekranlarından aldık.
-
 ### Pilot çalışmada ne gördük?
 
 **%78 (18/23)** katılımcının söz tutma oranı pilot oturumlarının ikinci yarısında arttı. **224 oturumda** toplam söz tutma oranı ilk yarıda **%44 (49/111)**, ikinci yarıda **%65 (74/113)** oldu. Son ankette **19/23** katılımcı, uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü belirtti. Pilotumuzda karşılaştırma grubu yoktu.
@@ -50,6 +44,12 @@ SözümSöz’ü, telefonunda planladığından uzun kalan kişilerin kendi sür
 İlk kullanımda Öğretici’yi açabilirsin. Web demosu uygulama oturumlarını kendi içinde simüle eder.
 
 ![Karar akışı](decision-flow.png)
+
+### Demoya bir bakış
+
+![Süre sözü, oturum sonucu ve kintsugi ağacından ekran görüntüleri](readme-demo-preview.png)
+
+Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Görselleri final sunumumuzdaki ürün ekranlarından aldık.
 
 ## SözümSöz içerikleri
 
@@ -130,12 +130,6 @@ Samsung Innovation Campus AI · Cohort 18 · Capstone Group 5
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="Demo/Live%20Demo/S%C3%B6z%C3%BCmS%C3%B6z.png" width="112" alt="Live demo QR code"></a>
 
-### Demo at a glance
-
-![Screenshots of the time promise, session outcome, and Kintsugi tree](readme-demo-preview.png)
-
-From left to right, choose a duration, review the session outcome, and see the Kintsugi tree in your profile. These are product screenshots from our final presentation.
-
 ### What did we see in the pilot?
 
 **78% (18/23)** of participants kept a higher share of their promises in the second half of the pilot. Across **224 sessions**, the overall share was **44% (49/111)** in the first half and **65% (74/113)** in the second. In the follow-up survey, **19/23** participants said they thought more often about how long they intended to stay before opening an app. Our pilot had no comparison group.
@@ -166,6 +160,12 @@ We built SözümSöz to help people who spend longer than planned on their phone
 Open the tutorial on your first visit. The web demo simulates app sessions within the prototype.
 
 ![Decision flow](decision-flow.png)
+
+### Demo at a glance
+
+![Screenshots of the time promise, session outcome, and Kintsugi tree](readme-demo-preview.png)
+
+From left to right, choose a duration, review the session outcome, and see the Kintsugi tree in your profile. These are product screenshots from our final presentation.
 
 ## SözümSöz features
 
