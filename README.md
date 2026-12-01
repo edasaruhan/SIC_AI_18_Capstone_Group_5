@@ -6,7 +6,7 @@ Samsung Innovation Campus AI · 18. dönem · Capstone Grup 5
 
 Çağan Erdem Üstündağ ve Begüm Somay · Eğitmen: Eda Nur Saruhan
 
-[Canlı demoyu aç](https://sozum-soz-demo.roanseahorse32.chatgpt.site/) · [Tek dosyalık HTML’yi indir](https://raw.githubusercontent.com/edasaruhan/SIC_AI_18_Capstone_Group_5/main/S%C3%B6z%C3%BCmS%C3%B6z.html) · [QR kodu](S%C3%B6z%C3%BCmS%C3%B6z.png) · [English](#english)
+[**Canlı demoyu aç / Live demo**](https://sozum-soz-demo.roanseahorse32.chatgpt.site/) · [**Final sunumu / Final presentation**](S%C3%B6z%C3%BCmS%C3%B6z_Sunum.pdf) · [**HTML’yi indir / Download HTML**](https://raw.githubusercontent.com/edasaruhan/SIC_AI_18_Capstone_Group_5/main/S%C3%B6z%C3%BCmS%C3%B6z.html) · [**QR**](S%C3%B6z%C3%BCmS%C3%B6z.png) · [**English**](#english)
 
 <a href="https://sozum-soz-demo.roanseahorse32.chatgpt.site/"><img src="S%C3%B6z%C3%BCmS%C3%B6z.png" width="124" alt="SözümSöz canlı demosunu açan QR kodu"></a>
 
@@ -18,6 +18,14 @@ Samsung Innovation Campus AI · 18. dönem · Capstone Grup 5
 4. **İlerlemene bak.** Profil’de tuttuğun sözler ağacına yansır. Arkadaşlar bölümü haftalık hedefi ve sosyal destek fikrini örnek profillerle gösterir.
 
 **Öğretici** ilk kullanımda ekranları adım adım gösterir. Web demosu oturumları kendi içinde simüle eder. Yerel kullanım için HTML dosyasını indirip tarayıcıda açabilirsin.
+
+![Söz verme, tahmin, oturum ve sonuçtan oluşan karar akışı / From promise and estimate to session and outcome](decision-flow.png)
+
+## Mimari
+
+Eğitim sırasında LSApp olaylarından simüle süre sözleri oluşturulur ve LightGBM modeli kalibre edilir. Dağıtılan HTML, model ağaçlarını ve JavaScript değerlendiriciyi birlikte taşır. Tarayıcıdaki tahmin, seçilen süreyi ve yerel oturum geçmişini kullanır. Tamamlanan oturumun sonucu yerel geçmişe eklenir. Koçun isteğe bağlı canlı bağlantısı, bu model akışından ayrıdır.
+
+![Eğitim hattı, tek HTML paketi ve tarayıcıda çalışan model / Training, standalone bundle and browser inference](architecture.png)
 
 ## Model ve değerlendirme
 
@@ -31,6 +39,8 @@ SözümSöz, cihazda çalışan LightGBM tahminini, zamanında hatırlatmayı ve
 | ECE / Brier | 0,0165 / 0,2353 |
 
 **Hatırlatma politikası**, çevrimdışı değerlendirmede oturumların **%12,3’üne** uyarı vererek ihlallerin **%24,5’ini** yakaladı. Uyarı verilen oturumlarda kesinlik **%96,9** idi. Bunlar yeniden oynatma ölçümleridir. Hatırlatmanın davranışı değiştirdiğini ölçmek için karşılaştırmalı saha değerlendirmesi gerekir.
+
+![Modelin ROC-AUC, ECE ve Brier skorları ile hatırlatma politikasının kesinliği ve kapsamı / Model metrics and reminder-policy trade-offs](model-metrics.png)
 
 **Kanıt paneli → Pilot karnesi** bölümünde **Örnek satırları yükle** düğmesiyle 24 simüle kayıt açılır. Panel, CSV’deki önceden üretilmiş söz tutma olasılığını (`pred_kept`) ve gerçekleşen sonucu (`kept`) karşılaştırarak ROC-AUC, Brier ve ECE’yi tarayıcıda hesaplar. Bu örnek, capstone sunumundaki pilot oturumlarından ayrıdır.
 
@@ -65,4 +75,20 @@ Hackathon döneminde bildirilen **0,881 ve 0,784 ROC-AUC** değerleri yeniden ü
 
 [Open the demo](https://sozum-soz-demo.roanseahorse32.chatgpt.site/) and use **English** in the header. The standalone HTML includes the model and interface. The prediction and CSV evaluation run locally in the browser. Optional live coaching uses the provider the user configures.
 
-The shipped LightGBM model’s chronological test ROC-AUC is **0.6383**, with **ECE 0.0165**. Training and offline policy evaluation use simulated duration promises derived from LSApp usage traces. The capstone pilot summary and the Evidence panel’s 24-row synthetic example are distinct. See the Turkish sections above for the study summary, validation metrics, and historical deliverables.
+### Decision flow and architecture
+
+Choose an app → set a time promise → review the estimate → start the session → see the outcome. The **Hook Score** describes attention-retaining app design. The model estimates the probability of keeping a particular promise. A locally stored outcome can inform later estimates. The web prototype simulates sessions inside the demo.
+
+Training uses simulated duration promises derived from LSApp. The exported LightGBM trees and JavaScript inference engine ship together in the standalone HTML. The [architecture diagram](architecture.png) and [decision flow](decision-flow.png) cover both stages.
+
+### Evidence
+
+| Offline evaluation | Result |
+|---|---:|
+| Chronological test ROC-AUC (95% CI) | **0.6383** [0.6304–0.6469] |
+| Expected calibration error / Brier score | **0.0165** / **0.2353** |
+| Reminder precision / sessions alerted / overruns detected | **96.9% / 12.3% / 24.5%** |
+
+The [model and reminder chart](model-metrics.png) shows the precision and coverage trade-off. The Evidence panel’s **24-row simulated CSV** lets visitors reproduce the metrics in the browser. The separate capstone pilot summary reports **23 participants and 224 sessions**. Promise keeping rose from **49/111** in the first half to **74/113** in the second. In the follow-up survey, **19/23** reported thinking about their intended duration more often. The before-and-after observations do not establish causality.
+
+[Final presentation (Turkish)](S%C3%B6z%C3%BCmS%C3%B6z_Sunum.pdf) · [Historical coursework deliverables](#teslim-dosyaları)
