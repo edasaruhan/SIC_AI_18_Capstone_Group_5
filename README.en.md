@@ -1,6 +1,6 @@
 **[TÜRKÇE OKUMAK İÇİN TIKLAYIN](README.md)**
 
-<img src="sozumsoz-logo.svg" width="88" alt="SözümSöz app icon">
+<img src="Gorseller/Visuals/sozumsoz-logo.svg" width="88" alt="SözümSöz app icon">
 
 # SözümSöz (My Word Is My Bond)
 
@@ -37,7 +37,7 @@ We built SözümSöz to help people who spend longer than planned on their phone
 
 Open the tutorial on your first visit. The web demo simulates app sessions within the prototype.
 
-![Decision flow](decision-flow.png)
+![Decision flow](Gorseller/Visuals/decision-flow.png)
 
 ## SözümSöz features
 
@@ -54,7 +54,7 @@ Open the tutorial on your first visit. The web demo simulates app sessions withi
 
 We trained our LightGBM model on simulated time promises derived from LSApp usage events. The source data includes 292 users, 87 apps, and 3,658,589 events. We bundled the model trees and JavaScript evaluator into a single HTML file. Predictions use the selected duration and local session history.
 
-![System architecture](architecture.png)
+![System architecture](Gorseller/Visuals/architecture.png)
 
 ## Verification and pilot results
 
@@ -69,7 +69,7 @@ We tested SözümSöz with **284 automated checks, including 233 verification te
 
 In offline replay, our reminder policy alerted on 12.3% of sessions, caught 24.5% of overruns, and achieved 96.9% precision.
 
-![Model and reminder metrics](model-metrics.png)
+![Model and reminder metrics](Gorseller/Visuals/model-metrics.png)
 
 In our pilot, we recorded **224 sessions with 23 participants**. When we split each participant’s sessions into two halves, promise keeping was **49/111 (44%)** in the first half and **74/113 (65%)** in the second. It increased for **18/23 participants**. In the follow-up survey, **19/23 participants** said they thought more often about how long they would stay before opening an app. The pilot had no comparison group.
 

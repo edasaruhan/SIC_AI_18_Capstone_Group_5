@@ -1,6 +1,6 @@
 **[PLEASE CLICK HERE TO READ IN ENGLISH](#english)**
 
-<img src="sozumsoz-logo.svg" width="88" alt="SözümSöz uygulama simgesi">
+<img src="Gorseller/Visuals/sozumsoz-logo.svg" width="88" alt="SözümSöz uygulama simgesi">
 
 # SözümSöz
 
@@ -43,11 +43,11 @@ SözümSöz’ü, telefonunda planladığından uzun kalan kişilerin kendi sür
 
 İlk kullanımda Öğretici’yi açabilirsin. Web demosu uygulama oturumlarını kendi içinde simüle eder.
 
-![Karar akışı](decision-flow.png)
+![Karar akışı](Gorseller/Visuals/decision-flow.png)
 
 ### Demoya bir bakış
 
-![Süre sözü, oturum sonucu ve kintsugi ağacından ekran görüntüleri](readme-demo-preview.png)
+![Süre sözü, oturum sonucu ve kintsugi ağacından ekran görüntüleri](Gorseller/Visuals/readme-demo-preview.png)
 
 Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Görselleri final sunumumuzdaki ürün ekranlarından aldık.
 
@@ -76,7 +76,7 @@ Soldan sağa süre seçimi, oturum sonucu ve Profil’deki kintsugi ağacı. Gö
 
 LightGBM modelimizi LSApp kullanım olaylarından oluşturduğumuz simüle süre sözleriyle eğittik. Kaynak veri 292 kullanıcı, 87 uygulama ve 3.658.589 olay içeriyor. Model ağaçlarını ve JavaScript değerlendiriciyi tek HTML’ye paketledik. Tahmin, seçilen süreyi ve yerel oturum geçmişini kullanır.
 
-![Sistem mimarisi](architecture.png)
+![Sistem mimarisi](Gorseller/Visuals/architecture.png)
 
 ## Doğrulama ve pilot sonuçları
 
@@ -91,7 +91,7 @@ SözümSöz’ü **233 doğrulama testi dâhil 284 otomatik kontrolle** sınadı
 
 Çevrimdışı değerlendirmede hatırlatma politikamız oturumların %12,3’ünde uyarı verdi, süre aşımlarının %24,5’ini yakaladı ve %96,9 kesinlik elde etti.
 
-![Model ve hatırlatma ölçümleri](model-metrics.png)
+![Model ve hatırlatma ölçümleri](Gorseller/Visuals/model-metrics.png)
 
 Pilotumuzda **23 katılımcıyla 224 oturum** kaydettik. Her katılımcının oturumlarını ikiye ayırdığımızda söz tutma oranı ilk yarıda **49/111 (%44)**, ikinci yarıda **74/113 (%65)** oldu. **18/23 katılımcıda** oran arttı. Son ankette **19/23 katılımcı** uygulamayı açmadan önce ne kadar kalacağını daha sık düşündüğünü söyledi. Pilot çalışmada karşılaştırma grubu yoktu.
 
@@ -159,11 +159,11 @@ We built SözümSöz to help people who spend longer than planned on their phone
 
 Open the tutorial on your first visit. The web demo simulates app sessions within the prototype.
 
-![Decision flow](decision-flow.png)
+![Decision flow](Gorseller/Visuals/decision-flow.png)
 
 ### Demo at a glance
 
-![Screenshots of the time promise, session outcome, and Kintsugi tree](readme-demo-preview.png)
+![Screenshots of the time promise, session outcome, and Kintsugi tree](Gorseller/Visuals/readme-demo-preview.png)
 
 From left to right, choose a duration, review the session outcome, and see the Kintsugi tree in your profile. These are product screenshots from our final presentation.
 
@@ -192,7 +192,7 @@ From left to right, choose a duration, review the session outcome, and see the K
 
 We trained our LightGBM model on simulated time promises derived from LSApp usage events. The source data includes 292 users, 87 apps, and 3,658,589 events. We bundled the model trees and JavaScript evaluator into a single HTML file. Predictions use the selected duration and local session history.
 
-![System architecture](architecture.png)
+![System architecture](Gorseller/Visuals/architecture.png)
 
 ## Verification and pilot results
 
@@ -207,7 +207,7 @@ We tested SözümSöz with **284 automated checks, including 233 verification te
 
 In offline replay, our reminder policy alerted on 12.3% of sessions, caught 24.5% of overruns, and achieved 96.9% precision.
 
-![Model and reminder metrics](model-metrics.png)
+![Model and reminder metrics](Gorseller/Visuals/model-metrics.png)
 
 In our pilot, we recorded **224 sessions with 23 participants**. When we split each participant’s sessions into two halves, promise keeping was **49/111 (44%)** in the first half and **74/113 (65%)** in the second. It increased for **18/23 participants**. In the follow-up survey, **19/23 participants** said they thought more often about how long they would stay before opening an app. The pilot had no comparison group.
 
